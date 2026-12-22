@@ -1,6 +1,6 @@
 # Negative Resolution of Question 29 (`q:universal`) in `arXiv:2610.22248`
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5005](https://img.shields.io/badge/unsolved--science-PR%20%235005-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5005)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5005](https://img.shields.io/badge/unsolved--science-PR%20%235005-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5005) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542653.svg)](https://doi.org/10.5281/zenodo.25542653)
 
 This package provides a complete, self-contained, machine-checked Lean 4 (`v4.36.0`) negative resolution of **Question 29 (`q:universal`)** from:
 
@@ -37,3 +37,9 @@ The answer to **both** questions is **NO**, over **every field $k$**, for both t
 ```bash
 python verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542653](https://doi.org/10.5281/zenodo.25542653)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542652](https://doi.org/10.5281/zenodo.25542652)
+- **Zenodo Record:** https://zenodo.org/record/25542653

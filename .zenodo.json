@@ -1,0 +1,28 @@
+{
+  "title": "Formal Negative Resolution of Question 29 (arXiv:2610.22248): Non-Universality and Obstructions to Graph Full Embeddings for Evolution Algebras",
+  "description": "<p>This work provides a complete negative resolution of Question 29 (<em>Universality</em>) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), asking whether the category of (perfect) evolution <em>k</em>-algebras is algebraically universal in the sense of Pultr and Trnková, or at least admits a full embedding of the category of graphs.</p><p>We prove the answer to both questions is negative over every field <em>k</em>, for both Evo(<em>k</em>) and PerfEvo(<em>k</em>) (and any full subcategory of <em>k</em>-algebras). No full embedding exists from simple undirected graphs (Hom(<em>K</em>₃, <em>K</em>₂) = ∅), directed graphs with loops (Hom(<em>L</em>₁, <em>E</em>₁) = ∅), loopless directed graphs (Hom(<em>P</em>₂, <em>E</em>₁) = ∅), or reflexive graphs (where <em>R</em>₁ has a unique endomorphism yet |Hom(<em>R</em>₁, <em>R</em>₂)| = 2, whereas in <em>k</em>-algebras only {0} has a unique endomorphism). The same rigid-object obstruction rules out full embeddings of unary algebras Alg(1), refuting Pultr–Trnková universality. Beyond zero-morphism obstructions, non-zero homomorphisms of perfect evolution algebras do not form a category (explicit <em>f</em> : <em>A</em>₁ → <em>A</em>₂, <em>g</em> : <em>A</em>₂ → <em>A</em>₁ satisfy <em>f</em>, <em>g</em> ≠ 0 and <em>g</em> ∘ <em>f</em> = 0), and for any simple <em>k</em>-algebra <em>A</em>, End(<em>A</em>) ∖ {0} is left-cancellative and cannot realize the 2-element idempotent monoid {1, <em>z</em>}.</p><p>All theorems are machine-checked in <code>EvolutionAlgebraUniversality.lean</code> (961 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) formalization using only standard core axioms, paired with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-algebra-universality-q29-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "algebraic universality",
+    "category theory",
+    "graph embeddings",
+    "Pultr-Trnková universality",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
